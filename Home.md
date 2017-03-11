@@ -1,0 +1,2 @@
+These files were screen scraped from the Canadian Parliamentary site at: http://www.lop.parl.gc.ca
+The Main data file has had occupations normalised to a subset of aggregated occupations reflecting their occupational background in light of its impact and potential policy bias. 
